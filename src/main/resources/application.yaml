@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: chat
+  datasource:
+    url: jdbc:mysql://localhost:3306/chatdb?useSSL=false&serverTimezone=Asia/Taipei
+    username: root
+    password: cashier
+    jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+
+    data:
+      mongodb:
+        uri: mongodb://localhost:27017/chatdb
+
+    redis:
+      host: localhost
+      port: 6379
+
+  server:
+    port: 8083
